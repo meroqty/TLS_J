@@ -1,7 +1,3 @@
-# Практическая и домашняя работа № 10. TLS и авторизация
-
-## Запуск (Linux / WSL)
-
 ```bash
 sudo apt install g++ libssl-dev openssl python3 python3-venv
 python3 -m venv .venv
