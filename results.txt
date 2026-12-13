@@ -1,0 +1,46 @@
+Received: Hello from server
+Received: Hello from client
+plain / localhost: OK
+TCP exchange: OK
+TLSv1.3 TLS_AES_256_GCM_SHA384
+Certificate: OK
+Received: Hello from server
+TLSv1.3 TLS_AES_256_GCM_SHA384
+Received: Hello from client
+tls / localhost: OK
+TCP exchange: OK
+handshake failed
+8017CA1F227F0000:error:0A000086:SSL routines:tls_post_process_server_certificate:certificate verify failed:../ssl/statem/statem_clnt.c:2124:
+handshake failed
+809741BB287F0000:error:0A000412:SSL routines:ssl3_read_bytes:ssl/tls alert bad certificate:../ssl/record/rec_layer_s3.c:918:SSL alert number 42
+tls / wrong.local: OK
+Certificate rejected: OK
+Connecting to 127.0.0.1
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=localhost
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Verified peername: localhost
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+OpenSSL certificate verification: OK
+JWT missing 401: OK
+Wrong password 401: OK
+Admin JWT 200: OK
+User JWT 403: OK
+User profile 200: OK
+Invalid JWT 401: OK
+Expired JWT 401: OK
+OAuth authorization form 200: OK
+OAuth authorization 303: OK
+OAuth redirect URI: OK
+OAuth callback and state: OK
+OAuth PKCE mismatch 400: OK
+OAuth token 200: OK
+OAuth API access 200: OK
+OAuth limited scope 403: OK
+OAuth code single use 400: OK
+All checks passed
